@@ -1,0 +1,6 @@
+{
+  "name": "Engine Studio 3D",
+  "description": "Interactive 3D simulator teaching how 4-stroke and 2-stroke internal combustion engines work from scratch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

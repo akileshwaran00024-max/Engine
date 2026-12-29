@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Engine Studio 3D</string>
+    <string name="tab_controls">Controls</string>
+    <string name="tab_compare">Compare</string>
+    <string name="tab_parts">Parts Guide</string>
+    <string name="mode_four_stroke">4-Stroke</string>
+    <string name="mode_two_stroke">2-Stroke</string>
+    <string name="action_play">Play simulation</string>
+    <string name="action_pause">Pause simulation</string>
+    <string name="action_step">Next stroke</string>
+    <string name="action_reset_camera">Reset camera</string>
+    <string name="action_mute">Toggle engine sound</string>
+    <string name="action_close">Close</string>
+</resources>
